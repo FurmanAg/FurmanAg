@@ -1,16 +1,13 @@
-## Hi there 👋
+### Привіт, я Макс 👋
 
-<!--
-**FurmanAg/FurmanAg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Займаюся фронтенд-розробкою та поступово заглиблююсь у фулстек. Будую вебзастосунки на React, розбираюся з клієнтською архітектурою, роутингом, станом та API, а у вільний час експериментую з інтерфейсами, PWA та невеликими pet-проєктами.
 
-Here are some ideas to get you started:
+#### Чим зараз користуюсь у роботі:
+- **Frontend:** HTML, CSS / SCSS, JavaScript, TypeScript, React, React Router, styled-components
+- **Backend / Інструменти:** Node.js (базовий рівень), Git, GitHub, Vite, Figma
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Над чим працюю:
+- **Світлоплан** — PWA-застосунок для планування справ та розрахунку автономності під час відключень світла (React, TypeScript, Vite).
+- Навчальні та власні вебпроєкти в межах курсу GoTeens та власної практики.
+
+📫 Як зв'язатися: @FurmanAg ---> ТГ
